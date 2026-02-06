@@ -1,0 +1,42 @@
+# Rust
+/target/
+# Note: Cargo.lock is committed for reproducible builds (binary crate)
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+.cursorrules
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Conductor local data
+.conductor/
+
+# ML model cache (fastembed downloads)
+.fastembed_cache/
+
+# Working documentation (design drafts)
+workingDocs/
+
+# Internal strategy documents
+docs/OPEN_SOURCE_BUSINESS_PLAN.md
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+*.so
+*.dylib
+*.dll
